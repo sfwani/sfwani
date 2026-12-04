@@ -32,7 +32,7 @@ workflow orchestrators, and the serialization formats they trust.
 | [GHSA-qrjx-72xx-xhmh](https://sfwani.github.io/advisories/ghsa-qrjx-72xx-xhmh/) | `ag2` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
 | [CVE-2026-45675](https://sfwani.github.io/advisories/cve-2026-45675/) | `open-webui` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Privilege escalation (CWE-269) |
 | [GHSA-pqxw-g93w-hj9x](https://sfwani.github.io/advisories/ghsa-pqxw-g93w-hj9x/) | `trigger.dev` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Improper isolation (CWE-653) |
-| [GHSA-jc26-22qp-cgqj](https://sfwani.github.io/advisories/ghsa-jc26-22qp-cgqj/) | `trigger.dev` | ![7.9 High](https://img.shields.io/badge/7.9-High-cf222e?style=flat-square) | Missing authentication (CWE-306) |
+| [GHSA-jc26-22qp-cgqj](https://sfwani.github.io/advisories/ghsa-jc26-22qp-cgqj/) | `Trigger.dev Self-Hosted` | ![7.9 High](https://img.shields.io/badge/7.9-High-cf222e?style=flat-square) | Missing authentication (CWE-306) |
 | [GHSA-3c52-v5v2-3r56](https://sfwani.github.io/advisories/ghsa-3c52-v5v2-3r56/) | `budibase` | ![7.7 High](https://img.shields.io/badge/7.7-High-cf222e?style=flat-square) | Server side request forgery (CWE-918) |
 | [CVE-2026-56673](https://sfwani.github.io/advisories/cve-2026-56673/) | `ComfyUI` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
 | [CVE-2026-56671](https://sfwani.github.io/advisories/cve-2026-56671/) | `ComfyUI` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
