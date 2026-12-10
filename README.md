@@ -10,7 +10,7 @@ infrastructure that runs large language models: agent frameworks, inference serv
 workflow orchestrators, and the serialization formats they trust.
 
 <!-- COUNTERS:START -->
-`13 CVEs assigned` &nbsp;·&nbsp; `30 published advisories` &nbsp;·&nbsp; `167 filed across 59 projects`
+`13 CVEs assigned` &nbsp;·&nbsp; `42 published advisories` &nbsp;·&nbsp; `255 filed across 81 projects`
 <!-- COUNTERS:END -->
 
 </div>
@@ -23,7 +23,11 @@ workflow orchestrators, and the serialization formats they trust.
 | [CVE-2026-130169](https://sfwani.github.io/advisories/cve-2026-130169/) | `autogpt-platform-beta` | ![10.0 Critical](https://img.shields.io/badge/10.0-Critical-8b1a1a?style=flat-square) | Authentication bypass (CWE-287) |
 | [GHSA-42mf-vpmr-gw5r](https://sfwani.github.io/advisories/ghsa-42mf-vpmr-gw5r/) | `ag2` | ![9.9 Critical](https://img.shields.io/badge/9.9-Critical-8b1a1a?style=flat-square) | Command injection (CWE-78) |
 | [CVE-2026-49950](https://sfwani.github.io/advisories/cve-2026-49950/) | `xinference` | ![9.3 Critical](https://img.shields.io/badge/9.3-Critical-8b1a1a?style=flat-square) | Missing authentication (CWE-306) |
+| [GHSA-gjf9-3p3r-9h9c](https://sfwani.github.io/advisories/ghsa-gjf9-3p3r-9h9c/) | `gpustack` | ![9.1 Critical](https://img.shields.io/badge/9.1-Critical-8b1a1a?style=flat-square) | Code injection (CWE-94) |
+| [GHSA-33f6-vcmh-2xfm](https://sfwani.github.io/advisories/ghsa-33f6-vcmh-2xfm/) | `gpustack` | ![9.0 Critical](https://img.shields.io/badge/9.0-Critical-8b1a1a?style=flat-square) | Privilege escalation (CWE-269) |
 | [GHSA-hxvp-ff3g-qcj7](https://sfwani.github.io/advisories/ghsa-hxvp-ff3g-qcj7/) | `@vendure/core` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Information disclosure (CWE-200) |
+| [GHSA-f8ff-j5hq-jqc9](https://sfwani.github.io/advisories/ghsa-f8ff-j5hq-jqc9/) | `cognee` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | External file path control (CWE-73) |
+| [GHSA-9vwx-hfm8-g59g](https://sfwani.github.io/advisories/ghsa-9vwx-hfm8-g59g/) | `gpustack` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Access control (CWE-284) |
 | [GHSA-v3vj-mch3-x6c2](https://sfwani.github.io/advisories/ghsa-v3vj-mch3-x6c2/) | `omnigent` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Resource exposure (CWE-668) |
 | [GHSA-5mc6-2qfj-59cg](https://sfwani.github.io/advisories/ghsa-5mc6-2qfj-59cg/) | `opik` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Code injection (CWE-94) |
 | [CVE-2026-57516](https://sfwani.github.io/advisories/cve-2026-57516/) | `ray` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Code injection (CWE-94) |
@@ -35,17 +39,25 @@ workflow orchestrators, and the serialization formats they trust.
 | [CVE-2026-126195](https://sfwani.github.io/advisories/cve-2026-126195/) | `ray` | ![8.0 High](https://img.shields.io/badge/8.0-High-cf222e?style=flat-square) | Unsafe deserialization (CWE-502) |
 | [GHSA-jc26-22qp-cgqj](https://sfwani.github.io/advisories/ghsa-jc26-22qp-cgqj/) | `Trigger.dev Self-Hosted` | ![7.9 High](https://img.shields.io/badge/7.9-High-cf222e?style=flat-square) | Missing authentication (CWE-306) |
 | [GHSA-3c52-v5v2-3r56](https://sfwani.github.io/advisories/ghsa-3c52-v5v2-3r56/) | `budibase` | ![7.7 High](https://img.shields.io/badge/7.7-High-cf222e?style=flat-square) | Server side request forgery (CWE-918) |
+| [GHSA-9jmg-hx5p-h592](https://sfwani.github.io/advisories/ghsa-9jmg-hx5p-h592/) | `gpustack` | ![7.7 High](https://img.shields.io/badge/7.7-High-cf222e?style=flat-square) | Information disclosure (CWE-200) |
+| [GHSA-7345-vjfr-2hcx](https://sfwani.github.io/advisories/ghsa-7345-vjfr-2hcx/) | `gpustack` | ![7.7 High](https://img.shields.io/badge/7.7-High-cf222e?style=flat-square) | Information disclosure (CWE-200) |
 | [CVE-2026-56673](https://sfwani.github.io/advisories/cve-2026-56673/) | `ComfyUI` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
 | [CVE-2026-56671](https://sfwani.github.io/advisories/cve-2026-56671/) | `ComfyUI` | ![7.5 High](https://img.shields.io/badge/7.5-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
 | [CVE-2026-59714](https://sfwani.github.io/advisories/cve-2026-59714/) | `open-webui` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Missing authorization (CWE-862) |
 | [GHSA-w677-p6hx-85vw](https://sfwani.github.io/advisories/ghsa-w677-p6hx-85vw/) | `teable` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Authentication bypass (CWE-287) |
 | [GHSA-8p4j-2mm9-rh78](https://sfwani.github.io/advisories/ghsa-8p4j-2mm9-rh78/) | `Tracecat` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
+| [GHSA-x8j9-8fmf-r3p7](https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/) | `fastgpt` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Resource exhaustion (CWE-400) |
 | [CVE-2026-53577](https://sfwani.github.io/advisories/cve-2026-53577/) | `kestra` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
-| [GHSA-jcc2-3vff-7867](https://sfwani.github.io/advisories/ghsa-jcc2-3vff-7867/) | `nocodb` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | CWE-522 |
+| [GHSA-jcc2-3vff-7867](https://sfwani.github.io/advisories/ghsa-jcc2-3vff-7867/) | `nocodb` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Credential exposure (CWE-522) |
 | [GHSA-jvm6-86c5-f8j8](https://sfwani.github.io/advisories/ghsa-jvm6-86c5-f8j8/) | `teable` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
+| [GHSA-vx6g-wggx-mwwv](https://sfwani.github.io/advisories/ghsa-vx6g-wggx-mwwv/) | `tooljet` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
+| [GHSA-mp49-qvg2-jp9f](https://sfwani.github.io/advisories/ghsa-mp49-qvg2-jp9f/) | `gpustack` | ![6.4 Medium](https://img.shields.io/badge/6.4-Medium-d4a72c?style=flat-square) | Missing authorization (CWE-862) |
+| [GHSA-ff8q-w4m5-4h73](https://sfwani.github.io/advisories/ghsa-ff8q-w4m5-4h73/) | `gpustack` | ![6.4 Medium](https://img.shields.io/badge/6.4-Medium-d4a72c?style=flat-square) | Unintended proxy (CWE-441) |
 | [CVE-2026-63342](https://sfwani.github.io/advisories/cve-2026-63342/) | `hatchet` | ![6.3 Medium](https://img.shields.io/badge/6.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
+| [GHSA-9w67-hfxr-j8x9](https://sfwani.github.io/advisories/ghsa-9w67-hfxr-j8x9/) | `tooljet` | ![5.9 Medium](https://img.shields.io/badge/5.9-Medium-d4a72c?style=flat-square) | Session expiration (CWE-613) |
 | [GHSA-59h8-w5q6-mfmp](https://sfwani.github.io/advisories/ghsa-59h8-w5q6-mfmp/) | `trigger.dev` | ![5.3 Medium](https://img.shields.io/badge/5.3-Medium-d4a72c?style=flat-square) | Missing authentication (CWE-306) |
 | [CVE-2026-73301](https://sfwani.github.io/advisories/cve-2026-73301/) | `@budibase/server` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Missing authorization (CWE-862) |
+| [GHSA-5vw3-3mvq-x566](https://sfwani.github.io/advisories/ghsa-5vw3-3mvq-x566/) | `nocodb` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
 | [GHSA-64mc-4p6f-r7x9](https://sfwani.github.io/advisories/ghsa-64mc-4p6f-r7x9/) | `vaultwarden` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
 | [GHSA-xf86-hfpm-92xr](https://sfwani.github.io/advisories/ghsa-xf86-hfpm-92xr/) | `directus` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-2da44e?style=flat-square) | Incorrect authorization (CWE-863) |
 | [CVE-2026-59715](https://sfwani.github.io/advisories/cve-2026-59715/) | `open-webui` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-2da44e?style=flat-square) | Missing authentication (CWE-306) |
