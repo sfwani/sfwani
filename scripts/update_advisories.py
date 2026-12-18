@@ -22,8 +22,8 @@ UA = "sfwani-profile-updater"
 
 # These two come from private research notes rather than the API, so they are
 # maintained by hand. Everything else on the page is derived from public data.
-REPORTS_FILED = 255
-PROJECTS_AUDITED = 81
+REPORTS_FILED = 257
+PROJECTS_AUDITED = 82
 
 SEVERITY_RANK = {"critical": 0, "high": 1, "medium": 2, "low": 3}
 SEVERITY_COLOR = {"critical": "8b1a1a", "high": "cf222e", "medium": "d4a72c", "low": "2da44e"}
@@ -121,6 +121,7 @@ CWE_LABELS = {
     "CWE-863": "Incorrect authorization",
     "CWE-653": "Improper isolation",
     "CWE-668": "Resource exposure",
+    "CWE-1188": "Insecure default",
     "CWE-73": "External file path control",
     "CWE-400": "Resource exhaustion",
     "CWE-441": "Unintended proxy",
