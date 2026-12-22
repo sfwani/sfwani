@@ -10,7 +10,7 @@ infrastructure that runs large language models: agent frameworks, inference serv
 workflow orchestrators, and the serialization formats they trust.
 
 <!-- COUNTERS:START -->
-`14 CVEs assigned` &nbsp;·&nbsp; `49 published advisories` &nbsp;·&nbsp; `257 filed across 82 projects`
+`14 CVEs assigned` &nbsp;·&nbsp; `59 published advisories` &nbsp;·&nbsp; `262 filed across 83 projects`
 <!-- COUNTERS:END -->
 
 </div>
@@ -34,7 +34,12 @@ workflow orchestrators, and the serialization formats they trust.
 | [GHSA-v3vj-mch3-x6c2](https://sfwani.github.io/advisories/ghsa-v3vj-mch3-x6c2/) | `omnigent` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Resource exposure (CWE-668) |
 | [GHSA-5mc6-2qfj-59cg](https://sfwani.github.io/advisories/ghsa-5mc6-2qfj-59cg/) | `opik` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Code injection (CWE-94) |
 | [CVE-2026-57516](https://sfwani.github.io/advisories/cve-2026-57516/) | `ray` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Code injection (CWE-94) |
+| [GHSA-x8p8-gv9p-p4mw](https://sfwani.github.io/advisories/ghsa-x8p8-gv9p-p4mw/) | `skypilot` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | External configuration control (CWE-15) |
+| [GHSA-v39p-35qf-mwm4](https://sfwani.github.io/advisories/ghsa-v39p-35qf-mwm4/) | `skypilot` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Code injection (CWE-94) |
+| [GHSA-jm7x-wgc3-gfv3](https://sfwani.github.io/advisories/ghsa-jm7x-wgc3-gfv3/) | `skypilot` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Missing authorization (CWE-862) |
+| [GHSA-pc25-mw6j-g6gg](https://sfwani.github.io/advisories/ghsa-pc25-mw6j-g6gg/) | `skypilot` | ![8.8 High](https://img.shields.io/badge/8.8-High-cf222e?style=flat-square) | Insecure direct object reference (CWE-639) |
 | [GHSA-jmr9-98g4-2phv](https://sfwani.github.io/advisories/ghsa-jmr9-98g4-2phv/) | `portainer` | ![8.7 High](https://img.shields.io/badge/8.7-High-cf222e?style=flat-square) | Access control (CWE-284) |
+| [GHSA-wvhh-j8v9-82p8](https://sfwani.github.io/advisories/ghsa-wvhh-j8v9-82p8/) | `skypilot` | ![8.3 High](https://img.shields.io/badge/8.3-High-cf222e?style=flat-square) | Insecure direct object reference (CWE-639) |
 | [CVE-2026-132257](https://sfwani.github.io/advisories/cve-2026-132257/) | `autogpt-platform-beta` | ![8.2 High](https://img.shields.io/badge/8.2-High-cf222e?style=flat-square) | Hard-coded crypto key (CWE-321) |
 | [GHSA-qrjx-72xx-xhmh](https://sfwani.github.io/advisories/ghsa-qrjx-72xx-xhmh/) | `ag2` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Path traversal (CWE-22) |
 | [GHSA-75mw-h354-ch76](https://sfwani.github.io/advisories/ghsa-75mw-h354-ch76/) | `agenta` | ![8.1 High](https://img.shields.io/badge/8.1-High-cf222e?style=flat-square) | Authentication bypass (CWE-287) |
@@ -50,10 +55,14 @@ workflow orchestrators, and the serialization formats they trust.
 | [GHSA-2q47-86pq-2x4w](https://sfwani.github.io/advisories/ghsa-2q47-86pq-2x4w/) | `agenta` | ![7.3 High](https://img.shields.io/badge/7.3-High-cf222e?style=flat-square) | Cross site scripting (CWE-79) |
 | [CVE-2026-59714](https://sfwani.github.io/advisories/cve-2026-59714/) | `open-webui` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Missing authorization (CWE-862) |
 | [GHSA-w677-p6hx-85vw](https://sfwani.github.io/advisories/ghsa-w677-p6hx-85vw/) | `teable` | ![7.1 High](https://img.shields.io/badge/7.1-High-cf222e?style=flat-square) | Authentication bypass (CWE-287) |
+| [GHSA-phq3-cjxc-56h7](https://sfwani.github.io/advisories/ghsa-phq3-cjxc-56h7/) | `harbor` | ![High](https://img.shields.io/badge/High-cf222e?style=flat-square) | Symlink following (CWE-59) |
+| [GHSA-97w7-rfwc-w8vh](https://sfwani.github.io/advisories/ghsa-97w7-rfwc-w8vh/) | `harbor` | ![High](https://img.shields.io/badge/High-cf222e?style=flat-square) | Argument injection (CWE-88) |
+| [GHSA-gqr9-vvw9-268m](https://sfwani.github.io/advisories/ghsa-gqr9-vvw9-268m/) | `harbor` | ![High](https://img.shields.io/badge/High-cf222e?style=flat-square) | Argument injection (CWE-88) |
 | [GHSA-8p4j-2mm9-rh78](https://sfwani.github.io/advisories/ghsa-8p4j-2mm9-rh78/) | `Tracecat` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
 | [GHSA-x8j9-8fmf-r3p7](https://sfwani.github.io/advisories/ghsa-x8j9-8fmf-r3p7/) | `fastgpt` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Resource exhaustion (CWE-400) |
 | [CVE-2026-53577](https://sfwani.github.io/advisories/cve-2026-53577/) | `kestra` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
 | [GHSA-jcc2-3vff-7867](https://sfwani.github.io/advisories/ghsa-jcc2-3vff-7867/) | `nocodb` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Credential exposure (CWE-522) |
+| [GHSA-gp9p-w5q7-vx83](https://sfwani.github.io/advisories/ghsa-gp9p-w5q7-vx83/) | `skypilot` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Information disclosure (CWE-200) |
 | [GHSA-jvm6-86c5-f8j8](https://sfwani.github.io/advisories/ghsa-jvm6-86c5-f8j8/) | `teable` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
 | [GHSA-vx6g-wggx-mwwv](https://sfwani.github.io/advisories/ghsa-vx6g-wggx-mwwv/) | `tooljet` | ![6.5 Medium](https://img.shields.io/badge/6.5-Medium-d4a72c?style=flat-square) | Server side request forgery (CWE-918) |
 | [GHSA-mp49-qvg2-jp9f](https://sfwani.github.io/advisories/ghsa-mp49-qvg2-jp9f/) | `gpustack` | ![6.4 Medium](https://img.shields.io/badge/6.4-Medium-d4a72c?style=flat-square) | Missing authorization (CWE-862) |
@@ -66,6 +75,7 @@ workflow orchestrators, and the serialization formats they trust.
 | [GHSA-5vw3-3mvq-x566](https://sfwani.github.io/advisories/ghsa-5vw3-3mvq-x566/) | `nocodb` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
 | [GHSA-x3j3-372v-rxpp](https://sfwani.github.io/advisories/ghsa-x3j3-372v-rxpp/) | `nocodb` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
 | [GHSA-64mc-4p6f-r7x9](https://sfwani.github.io/advisories/ghsa-64mc-4p6f-r7x9/) | `vaultwarden` | ![4.3 Medium](https://img.shields.io/badge/4.3-Medium-d4a72c?style=flat-square) | Incorrect authorization (CWE-863) |
+| [GHSA-7rwq-c36m-x379](https://sfwani.github.io/advisories/ghsa-7rwq-c36m-x379/) | `harbor` | ![Medium](https://img.shields.io/badge/Medium-d4a72c?style=flat-square) | Missing authentication (CWE-306) |
 | [GHSA-xf86-hfpm-92xr](https://sfwani.github.io/advisories/ghsa-xf86-hfpm-92xr/) | `directus` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-2da44e?style=flat-square) | Incorrect authorization (CWE-863) |
 | [CVE-2026-59715](https://sfwani.github.io/advisories/cve-2026-59715/) | `open-webui` | ![3.1 Low](https://img.shields.io/badge/3.1-Low-2da44e?style=flat-square) | Missing authentication (CWE-306) |
 | [GHSA-jmgj-cq6g-6hr2](https://sfwani.github.io/advisories/ghsa-jmgj-cq6g-6hr2/) | `nocodb` | ![2.7 Low](https://img.shields.io/badge/2.7-Low-2da44e?style=flat-square) | Incorrect authorization (CWE-863) |
